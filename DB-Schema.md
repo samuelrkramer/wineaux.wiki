@@ -1,5 +1,5 @@
 # DB Schema
-![image](https://user-images.githubusercontent.com/93889655/169920979-187154db-ae12-443c-bbb1-02b1d705f256.png)
+![Screen Shot 2022-05-24 at 7 51 26 PM](https://user-images.githubusercontent.com/97040789/170150221-e4542474-7071-44fa-b506-1ade3a9ac137.png)
 
 
 DB Schema made at https://dbdiagram.io/d/628c0481f040f104c180acf5
