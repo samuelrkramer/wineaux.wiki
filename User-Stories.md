@@ -21,6 +21,7 @@ do we need a splash page?
 * Each wine will have a feed consisting of its reviews
 
 ## Detailed review page
+* Displays flavor tags
 
 # Other requirements
 * Demo user
