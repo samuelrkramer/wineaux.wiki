@@ -23,17 +23,15 @@
 * Displays a list of reviews written by individual users
 * Displays a count of wines tasted and reviews left
 
-## Bonus Features
+# Bonus Features
 
-## Search
-* All users can use the search field in the navbar to search for wines
-* The search results are displayed as a feed of wines that link to those wine's info pages
-* If no relevant results are found a message is displayed to the user
-
-## Badges
-* Users with accounts will receive badges for certain milestones (eg first review, first wine added)
-* Badges are displayed on the user's profile page
-
+* Search
+  * All users can use the search field in the navbar to search for wines
+  * The search results are displayed as a feed of wines that link to those wine's info pages
+  * If no relevant results are found a message is displayed to the user
+* Badges
+  * Users with accounts will receive badges for certain milestones (eg first review, first wine added)
+  * Badges are displayed on the user's profile page
 * Friendships
 * Light and Dark theme
 * AWS
