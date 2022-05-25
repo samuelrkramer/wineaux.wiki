@@ -28,15 +28,15 @@
 * Displays reviews from other users on the same wine
 
 
-# Demo user
+### Demo user
 * Recruiters can log-in using the Demo Login button
-# Login page
+### Login page
 * The nav-link to login takes users to a separate login page
-# Create account page
+### Create account page
 * The nav-link to login takes users to a separate create-an-account page
-# About us links
+### About us links
 * Phantom links take the user to a page that shows information about the developers
-# 404 with a rhino!
+### 404 with a rhino!
 * A play on words with wineaux, a drunk rhino greets users on unfound routes.
 
 
