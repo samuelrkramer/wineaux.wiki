@@ -1,8 +1,12 @@
 # MVP Features
-* Wines CRUD
-* Reviews CRUD
-* Review feed
-* Profile
+
+## Wines CRUD
+
+## Reviews CRUD
+
+## Review feed
+
+## Profile
 
 ## Bonus
 * Search
