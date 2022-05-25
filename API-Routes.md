@@ -2,7 +2,7 @@
 ## /api/reviews
 ### GET
 * gets all reviews and lazy loads related models
-** will be used for all review feed pages
+  * will be used for all review feed pages
 
 ### POST
 * creates a new review
@@ -10,7 +10,7 @@
 ## /api/reviews/:reviewID
 ### GET
 * gets a specific review with specified ID
-** will be used for Detailed Review Page
+  * will be used for Detailed Review Page
 
 ### PUT
 * edits specific review with specified ID
@@ -40,4 +40,4 @@
 ## /api/users/:userId
 ### GET
 * gets specific user with specified user ID
-** will be used for User Pages
+  * will be used for User Pages
