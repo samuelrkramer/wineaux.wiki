@@ -1,3 +1,5 @@
+# Primary Features
+
 ## Homepage Feed and Browse Reviews
 * Logged in and logged out users can view this page
 * This page displays a collection of the most recent wine reviews
@@ -26,6 +28,8 @@
 ## Detailed review page
 * In addition to displaying the review text and rating, a detailed review also displays flavor tags
 * Displays reviews from other users on the same wine
+
+<hr>
 
 # Other Features
 ### Demo user
