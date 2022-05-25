@@ -3,7 +3,7 @@
 ## Wines CRUD
 * Logged in users can add wines
 * Logged in users can edit wines they've added
-* Logged in users can delete wines they've added
+* Logged in users can delete wines they've added. This will delete all reviews of that wine as well.
 * All users can view all wines
 
 ## Reviews CRUD
