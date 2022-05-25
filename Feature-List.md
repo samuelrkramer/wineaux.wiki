@@ -1,4 +1,5 @@
 # MVP Features
+These are the minimum viable features
 
 ## Wines CRUD
 
