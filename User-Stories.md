@@ -24,6 +24,7 @@
 
 ## Single Wine Review Feed
 * Each wine will have a feed consisting of its reviews
+  * Displays a picture, description, rating average
 
 ## Detailed review page
 * In addition to displaying the review text and rating, a detailed review also displays flavor tags
