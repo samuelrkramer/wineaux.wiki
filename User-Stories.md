@@ -31,7 +31,8 @@
 
 
 # Other Features
-<hr>
+<hr />
+
 ### Demo user
 * Recruiters can log-in using the Demo Login button
 ### Login page
