@@ -7,7 +7,7 @@
 ### POST
 * creates a new review
 
-## /api/reviews/:reviewID
+## /api/reviews/:reviewId
 ### GET
 * gets a specific review with specified ID
   * will be used for Detailed Review Page
