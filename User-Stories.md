@@ -29,9 +29,9 @@
 * In addition to displaying the review text and rating, a detailed review also displays flavor tags
 * Displays reviews from other users on the same wine
 
-<hr>
 
 # Other Features
+<hr>
 ### Demo user
 * Recruiters can log-in using the Demo Login button
 ### Login page
