@@ -42,8 +42,8 @@
 * The nav-link to login takes users to a separate create-an-account page
 ### About us links
 * Phantom links take the user to a page that shows information about the developers
-### 404 with a rhino!
-* A play on words with wineaux, a drunk rhino greets users on unfound routes.
+### 404!
+* A 404 page shows up for any invalid routes
 
 
 ----
